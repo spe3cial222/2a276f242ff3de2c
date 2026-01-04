@@ -1,0 +1,387 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0020,0
+Style: Title,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0020,0030,0050,0
+Style: Next Title,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0020,0040,0120,0
+Style: RightSign,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0300,0020,0080,0
+Style: LeftSign,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0120,0400,0040,0
+Style: EpNum,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0430,0020,0260,0
+Style: LowerLeft,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0020,0400,0020,0
+Style: LowerRight,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0400,0020,0020,0
+Style: DefaultRaise,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0060,0
+Style: DefaultLower,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:08.07,0:00:10.11,Default,,0000,0000,0000,,Yamada? What's wrong?
+Dialogue: 0,0:00:10.65,0:00:12.61,Default,,0000,0000,0000,,Your hair hit my eyeball.
+Dialogue: 0,0:00:12.61,0:00:14.57,Default,,0000,0000,0000,,No way! Sorry!
+Dialogue: 0,0:00:14.57,0:00:16.66,Default,,0000,0000,0000,,Are you okay? It got in your eye?
+Dialogue: 0,0:00:17.16,0:00:18.37,Default,,0000,0000,0000,,Let me see it.
+Dialogue: 0,0:00:18.37,0:00:19.29,Default,,0000,0000,0000,,Which eye?
+Dialogue: 0,0:00:27.25,0:00:29.25,Default,,0000,0000,0000,,I'm fine.
+Dialogue: 0,0:00:29.25,0:00:30.88,Default,,0000,0000,0000,,I'm sorry, Yamada!
+Dialogue: 0,0:00:30.88,0:00:32.72,Default,,0000,0000,0000,,You apologize, too, Runa!
+Dialogue: 0,0:00:33.22,0:00:37.22,Default,,0000,0000,0000,,I'm... sorry.
+Dialogue: 0,0:00:37.55,0:00:39.89,Default,,0000,0000,0000,,I'll tie my hair up, okay?
+Dialogue: 0,0:00:40.39,0:00:41.64,Default,,0000,0000,0000,,Um...
+Dialogue: 0,0:00:41.64,0:00:44.56,Default,,0000,0000,0000,,I'm heading back home for now.
+Dialogue: 0,0:00:45.35,0:00:45.95,Default,,0000,0000,0000,,What?
+Dialogue: 0,0:00:45.95,0:00:49.36,Default,,0000,0000,0000,,Because I didn't bring over\Nany of the tools I need.
+Dialogue: 0,0:00:49.57,0:00:50.61,Default,,0000,0000,0000,,Oh, but—
+Dialogue: 0,0:00:50.61,0:00:52.11,Default,,0000,0000,0000,,I'll be right back.
+Dialogue: 0,0:00:52.11,0:00:53.82,Default,,0000,0000,0000,,Isn't it a hassle going back and forth?
+Dialogue: 0,0:00:53.94,0:00:56.32,Default,,0000,0000,0000,,- I really feel bad now.\N- It's all right.
+Dialogue: 0,0:00:56.45,0:00:57.45,Default,,0000,0000,0000,,I live nearby.
+Dialogue: 0,0:02:43.10,0:02:51.69,Default,,0000,0000,0000,,{\an8}IDIOT
+Dialogue: 0,0:02:43.10,0:02:55.82,Default,,0000,0000,0000,,{\an7}UGLY
+Dialogue: 0,0:02:47.14,0:02:50.35,Default,,0000,0000,0000,,I don't mind if they bully me.
+Dialogue: 0,0:02:57.23,0:02:59.24,Default,,0000,0000,0000,,As long as I have you, Akito.
+Dialogue: 0,0:03:01.91,0:03:05.53,Default,,0000,0000,0000,,Let's always be together,\Neven after we're grown up.
+Dialogue: 0,0:03:12.67,0:03:14.79,Default,,0000,0000,0000,,I can't promise you that.
+Dialogue: 0,0:03:18.51,0:03:22.01,Default,,0000,0000,0000,,{\an8}Episode 07:\NYou Want To Feel at Ease?
+Dialogue: 0,0:03:19.13,0:03:20.13,Default,,0000,0000,0000,,Welcome!
+Dialogue: 0,0:03:20.13,0:03:22.01,Default,,0000,0000,0000,,{\an3}BROWN RICE TEA
+Dialogue: 0,0:03:23.34,0:03:25.35,Default,,0000,0000,0000,,Would you like a bag for that?
+Dialogue: 0,0:03:23.34,0:03:26.27,Default,,0000,0000,0000,,{\an8}BROWN RICE TEA
+Dialogue: 0,0:03:25.93,0:03:26.76,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:03:28.31,0:03:30.27,Default,,0000,0000,0000,,You always buy this one.
+Dialogue: 0,0:03:31.39,0:03:34.27,Default,,0000,0000,0000,,It's really good, isn't it?\NThis brand of tea?
+Dialogue: 0,0:03:34.40,0:03:35.81,Default,,0000,0000,0000,,Uh... yes.
+Dialogue: 0,0:03:36.65,0:03:38.65,Default,,0000,0000,0000,,I like this tea, too.
+Dialogue: 0,0:03:42.53,0:03:43.99,Default,,0000,0000,0000,,Thank you very much!
+Dialogue: 0,0:03:46.58,0:03:47.49,Default,,0000,0000,0000,,Excuse me!
+Dialogue: 0,0:03:50.41,0:03:52.46,Default,,0000,0000,0000,,I-If you don't mind...
+Dialogue: 0,0:03:52.46,0:03:53.92,Default,,0000,0000,0000,,can you tell me your name?
+Dialogue: 0,0:03:54.96,0:03:56.54,Default,,0000,0000,0000,,The uniform you wear...
+Dialogue: 0,0:03:56.54,0:03:58.71,Default,,0000,0000,0000,,you go to Tousei Academy, don't you?
+Dialogue: 0,0:03:58.71,0:04:00.55,Default,,0000,0000,0000,,I graduated from there myself.
+Dialogue: 0,0:04:02.59,0:04:06.76,Default,,0000,0000,0000,,I've been wanting to talk to you\Nfor a while now.
+Dialogue: 0,0:04:07.43,0:04:10.43,Default,,0000,0000,0000,,Sorry, but I'm in a hurry.
+Dialogue: 0,0:04:13.81,0:04:15.15,Default,,0000,0000,0000,,Of course you are.
+Dialogue: 0,0:04:16.81,0:04:21.69,Default,,0000,0000,0000,,{\an9}PARDON ME...
+Dialogue: 0,0:04:18.44,0:04:21.19,Default,,0000,0000,0000,,{\i1}Why is she looking at me like that?{\i0}
+Dialogue: 0,0:04:22.53,0:04:23.65,Default,,0000,0000,0000,,{\i1}I mean, I am in a hurry.{\i0}
+Dialogue: 0,0:04:24.32,0:04:26.82,Default,,0000,0000,0000,,{\i1}What would I talk about\Nwith a convenience store employee?{\i0}
+Dialogue: 0,0:04:28.78,0:04:30.91,Default,,0000,0000,0000,,{\i1}You're always like that, you know that?{\i0}
+Dialogue: 0,0:04:36.42,0:04:37.54,Default,,0000,0000,0000,,{\i1}I don't get it.{\i0}
+Dialogue: 0,0:04:38.59,0:04:39.46,Default,,0000,0000,0000,,{\i1}It's not my thing.{\i0}
+Dialogue: 0,0:04:40.50,0:04:43.63,Default,,0000,0000,0000,,{\i1}It's probably better to stay away.{\i0}
+Dialogue: 0,0:04:57.10,0:04:58.40,Default,,0000,0000,0000,,I'm back.
+Dialogue: 0,0:05:03.78,0:05:04.95,Default,,0000,0000,0000,,{\i1}No one's here.{\i0}
+Dialogue: 0,0:05:06.49,0:05:09.49,Default,,0000,0000,0000,,{\an8}YAMADA
+Dialogue: 0,0:05:11.87,0:05:18.38,Default,,0000,0000,0000,,{\an7}NAP TIME AFTER A MEAL
+Dialogue: 0,0:05:20.04,0:05:22.05,Default,,0000,0000,0000,,{\an8}{\i1}She looks so happy sleeping.{\i0}
+Dialogue: 0,0:05:27.34,0:05:29.22,Default,,0000,0000,0000,,{\i1}I'm going to work quietly.{\i0}
+Dialogue: 0,0:05:30.39,0:05:33.22,Default,,0000,0000,0000,,{\an6}OUT OF ORDER
+Dialogue: 0,0:05:51.28,0:05:52.12,Default,,0000,0000,0000,,{\i1}Close call.{\i0}
+Dialogue: 0,0:06:08.72,0:06:09.64,Default,,0000,0000,0000,,{\i1}Sorry.{\i0}
+Dialogue: 0,0:06:09.64,0:06:10.97,Default,,0000,0000,0000,,{\i1}I'll tie my hair up, okay?{\i0}
+Dialogue: 0,0:06:50.43,0:06:55.93,Default,,0000,0000,0000,,{\an8}YAMADA
+Dialogue: 0,0:07:43.77,0:07:44.90,Default,,0000,0000,0000,,What?!
+Dialogue: 0,0:07:45.24,0:07:46.90,Default,,0000,0000,0000,,{\an8}OW
+Dialogue: 0,0:07:45.31,0:07:46.90,Default,,0000,0000,0000,,Mr. Yamada?!
+Dialogue: 0,0:07:46.90,0:07:48.44,Default,,0000,0000,0000,,Huh? Huh? Huh?
+Dialogue: 0,0:07:48.44,0:07:49.53,Default,,0000,0000,0000,,Why are you here?
+Dialogue: 0,0:07:49.53,0:07:52.45,Default,,0000,0000,0000,,Why? Seriously? Huh?
+Dialogue: 0,0:07:53.45,0:07:54.41,Default,,0000,0000,0000,,I'm your fan!
+Dialogue: 0,0:07:54.78,0:07:56.28,Default,,0000,0000,0000,,{\i1}Yeah, he looks familiar.{\i0}
+Dialogue: 0,0:07:56.28,0:07:57.37,Default,,0000,0000,0000,,What are you doing here?
+Dialogue: 0,0:07:58.37,0:08:00.37,Default,,0000,0000,0000,,Well, it's complicated.
+Dialogue: 0,0:08:00.37,0:08:01.62,Default,,0000,0000,0000,,Complicated how?!
+Dialogue: 0,0:08:01.62,0:08:03.21,Default,,0000,0000,0000,,Can you be more specific, please?!
+Dialogue: 0,0:08:04.04,0:08:04.88,Default,,0000,0000,0000,,What a drag.
+Dialogue: 0,0:08:05.21,0:08:07.25,Default,,0000,0000,0000,,No way. Don't tell me\Nyou're really with Akane.
+Dialogue: 0,0:08:07.59,0:08:08.71,Default,,0000,0000,0000,,{\i1}Let me introduce you.{\i0}
+Dialogue: 0,0:08:08.71,0:08:10.05,Default,,0000,0000,0000,,{\i1}This is my new boyfriend!{\i0}
+Dialogue: 0,0:08:10.05,0:08:11.13,Default,,0000,0000,0000,,{\i1}No, I'm not.{\i0}
+Dialogue: 0,0:08:11.38,0:08:12.59,Default,,0000,0000,0000,,No, I don't think so.
+Dialogue: 0,0:08:12.59,0:08:14.47,Default,,0000,0000,0000,,Now that I've really thought about it,
+Dialogue: 0,0:08:14.47,0:08:17.01,Default,,0000,0000,0000,,that had to have been\NAkane's little charade.
+Dialogue: 0,0:08:17.51,0:08:19.52,Default,,0000,0000,0000,,She always wants\Nto make herself look good.
+Dialogue: 0,0:08:19.52,0:08:24.02,Default,,0000,0000,0000,,And besides, I'm checking all\Nyour social media postings every second!
+Dialogue: 0,0:08:24.02,0:08:26.11,Default,,0000,0000,0000,,It's business as usual!\NNo sign of a girlfriend!
+Dialogue: 0,0:08:26.11,0:08:27.65,Default,,0000,0000,0000,,Just like it's always been!
+Dialogue: 0,0:08:27.90,0:08:30.73,Default,,0000,0000,0000,,Hey, I'm not misreading you or anything,\Nso please don't worry!
+Dialogue: 0,0:08:32.32,0:08:37.37,Default,,0000,0000,0000,,Hey, actually, I came by today because\NI wanted to return something to her.
+Dialogue: 0,0:08:37.87,0:08:40.04,Default,,0000,0000,0000,,I don't see her on campus at all,
+Dialogue: 0,0:08:40.04,0:08:42.71,Default,,0000,0000,0000,,and I don't have any way\Nof contacting her anymore.
+Dialogue: 0,0:08:43.79,0:08:48.17,Default,,0000,0000,0000,,These are the containers for all\Nthe lunches she's made me and her plates.
+Dialogue: 0,0:08:48.17,0:08:51.21,Default,,0000,0000,0000,,See, I never did get around\Nto giving them back to her,
+Dialogue: 0,0:08:51.21,0:08:53.30,Default,,0000,0000,0000,,so now I've got a whole pile of them.
+Dialogue: 0,0:08:54.30,0:08:56.68,Default,,0000,0000,0000,,Just counting the lunchboxes,\NI've got around five.
+Dialogue: 0,0:08:56.68,0:08:59.01,Default,,0000,0000,0000,,So I thought the least I could do\Nwas to return them.
+Dialogue: 0,0:08:58.89,0:09:00.39,Default,,0000,0000,0000,,{\an9}LUNCHBOX TOWER
+Dialogue: 0,0:08:59.01,0:09:00.39,Default,,0000,0000,0000,,{\i1}Isn't that way too much?{\i0}
+Dialogue: 0,0:09:01.31,0:09:05.10,Default,,0000,0000,0000,,Well, I'm sure she doesn't want\Nto look at me anymore.
+Dialogue: 0,0:09:05.10,0:09:09.06,Default,,0000,0000,0000,,But when I finally started clearing\Nall this stuff, it got me thinking.
+Dialogue: 0,0:09:10.61,0:09:12.40,Default,,0000,0000,0000,,{\i1}I made you lunch!{\i0}
+Dialogue: 0,0:09:13.15,0:09:17.11,Default,,0000,0000,0000,,I started worrying if she was all right.
+Dialogue: 0,0:09:19.12,0:09:22.16,Default,,0000,0000,0000,,If I could see her doing okay,\Nit would give me peace of mind.
+Dialogue: 0,0:09:31.09,0:09:33.42,Default,,0000,0000,0000,,I think she's doing just fine.
+Dialogue: 0,0:09:36.22,0:09:38.89,Default,,0000,0000,0000,,Is that what you want to see?
+Dialogue: 0,0:09:43.35,0:09:45.94,Default,,0000,0000,0000,,Do you want peace of mind?
+Dialogue: 0,0:09:50.69,0:09:51.57,Default,,0000,0000,0000,,I think...
+Dialogue: 0,0:09:52.65,0:09:53.78,Default,,0000,0000,0000,,I'll leave now.
+Dialogue: 0,0:09:55.95,0:09:58.20,Default,,0000,0000,0000,,Sorry I was only thinking of myself.
+Dialogue: 0,0:09:59.24,0:10:02.33,Default,,0000,0000,0000,,Please don't tell Akane that I was here.
+Dialogue: 0,0:10:06.16,0:10:09.25,Default,,0000,0000,0000,,Just say that the lunchboxes\Nappeared out of the blue.
+Dialogue: 0,0:10:09.25,0:10:10.88,Default,,0000,0000,0000,,I'm counting on you!
+Dialogue: 0,0:10:10.88,0:10:11.96,Default,,0000,0000,0000,,Right.
+Dialogue: 0,0:10:17.59,0:10:20.43,Default,,0000,0000,0000,,I'll be rooting for you\Nduring your next tournament!
+Dialogue: 0,0:10:28.48,0:10:30.98,Default,,0000,0000,0000,,{\an8}STARE
+Dialogue: 0,0:10:32.15,0:10:32.98,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:33.94,0:10:35.32,Default,,0000,0000,0000,,Um...
+Dialogue: 0,0:10:36.28,0:10:37.82,Default,,0000,0000,0000,,{\i1}How long have you been there?{\i0}
+Dialogue: 0,0:10:39.28,0:10:42.03,Default,,0000,0000,0000,,Uh... these lunchboxes...
+Dialogue: 0,0:10:42.24,0:10:47.75,Default,,0000,0000,0000,,{\an5}FULFILLING HIS PROMISE DESPITE THE FACT\NTHAT IT'S CLEARLY GOING TO FAIL
+Dialogue: 0,0:10:42.87,0:10:44.16,Default,,0000,0000,0000,,just appeared.
+Dialogue: 0,0:10:58.38,0:11:01.39,Default,,0000,0000,0000,,Hey, that's really a stretch, you know!
+Dialogue: 0,0:11:02.01,0:11:04.47,Default,,0000,0000,0000,,It's funny to hear you\Nsaying that with a straight face!
+Dialogue: 0,0:11:07.22,0:11:08.89,Default,,0000,0000,0000,,Thanks for dealing with him for me!
+Dialogue: 0,0:11:10.06,0:11:10.90,Default,,0000,0000,0000,,Uh...
+Dialogue: 0,0:11:14.73,0:11:17.44,Default,,0000,0000,0000,,Um, let me give this back to you.
+Dialogue: 0,0:11:20.91,0:11:23.82,Default,,0000,0000,0000,,Hey, it must have fallen out\Nwithout my noticing!
+Dialogue: 0,0:11:23.82,0:11:26.37,Default,,0000,0000,0000,,Yes. I took it off.
+Dialogue: 0,0:11:26.87,0:11:27.87,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:28.83,0:11:31.42,Default,,0000,0000,0000,,I took it off. While you were sleeping.
+Dialogue: 0,0:11:32.96,0:11:34.08,Default,,0000,0000,0000,,Oh.
+Dialogue: 0,0:11:35.17,0:11:36.42,Default,,0000,0000,0000,,Really?
+Dialogue: 0,0:11:37.42,0:11:39.05,Default,,0000,0000,0000,,You did, huh?
+Dialogue: 0,0:11:39.05,0:11:40.01,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:11:40.01,0:11:40.84,Default,,0000,0000,0000,,Sorry about that.
+Dialogue: 0,0:11:41.63,0:11:42.72,Default,,0000,0000,0000,,What? Why?
+Dialogue: 0,0:11:42.84,0:11:46.85,Default,,0000,0000,0000,,{\an6}NOT THAT I MIND...
+Dialogue: 0,0:11:49.10,0:11:50.10,Default,,0000,0000,0000,,I don't know.
+Dialogue: 0,0:11:52.19,0:11:53.44,Default,,0000,0000,0000,,For some reason...
+Dialogue: 0,0:11:53.98,0:11:55.44,Default,,0000,0000,0000,,I wanted to do it.
+Dialogue: 0,0:11:57.78,0:11:58.65,Default,,0000,0000,0000,,I'm not sure why.
+Dialogue: 0,0:12:01.20,0:12:03.61,Default,,0000,0000,0000,,What—What are you talking about?
+Dialogue: 0,0:12:08.16,0:12:09.12,Default,,0000,0000,0000,,It's Eita.
+Dialogue: 0,0:12:10.70,0:12:12.00,Default,,0000,0000,0000,,Thanks for getting back to me.
+Dialogue: 0,0:12:13.71,0:12:14.54,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:12:15.71,0:12:18.00,Default,,0000,0000,0000,,Okay, can I tell you\Nwhich parts I don't have?
+Dialogue: 0,0:12:18.25,0:12:20.71,Default,,0000,0000,0000,,{\i1}Hey, hold up a sec.\NI'm gonna write it down.{\i0}
+Dialogue: 0,0:12:21.34,0:12:22.88,Default,,0000,0000,0000,,{\i1}Let's see.{\i0}
+Dialogue: 0,0:12:25.89,0:12:27.51,Default,,0000,0000,0000,,{\i1}What's going on?{\i0}
+Dialogue: 0,0:12:30.02,0:12:35.02,Default,,0000,0000,0000,,{\an1}BIRTHDAY: MAY 9        AGE: 20
+Dialogue: 0,0:12:30.02,0:12:35.02,Default,,0000,0000,0000,,{\an3}GENDER: FEMALE
+Dialogue: 0,0:12:32.06,0:12:34.02,Default,,0000,0000,0000,,{\an8}Ms. Akane Kinoshita, right?
+Dialogue: 0,0:12:35.77,0:12:37.48,Default,,0000,0000,0000,,Any preferences regarding shifts?
+Dialogue: 0,0:12:37.98,0:12:41.28,Default,,0000,0000,0000,,As long as I don't have class,\NI can take any shift.
+Dialogue: 0,0:12:41.28,0:12:43.57,Default,,0000,0000,0000,,Well, that's what I like to hear!
+Dialogue: 0,0:12:43.57,0:12:46.48,Default,,0000,0000,0000,,Since your school is nearby,\Nthe commute will be easy, right?
+Dialogue: 0,0:12:46.48,0:12:47.03,Default,,0000,0000,0000,,Yes!
+Dialogue: 0,0:12:47.53,0:12:51.91,Default,,0000,0000,0000,,We get a lot of business here, so I'd\Nlike you to come in as much as possible.
+Dialogue: 0,0:12:51.91,0:12:53.04,Default,,0000,0000,0000,,Is that okay?
+Dialogue: 0,0:12:53.04,0:12:57.42,Default,,0000,0000,0000,,{\an4}LACK OF MONEY
+Dialogue: 0,0:12:53.41,0:12:55.00,Default,,0000,0000,0000,,Yes! I'm going to give it my all!
+Dialogue: 0,0:12:56.46,0:12:58.21,Default,,0000,0000,0000,,{\i1}A part-time job at a convenience store?{\i0}
+Dialogue: 0,0:12:58.21,0:13:00.13,Default,,0000,0000,0000,,{\i1}I didn't know\Nyou were interviewing for that.{\i0}
+Dialogue: 0,0:13:00.13,0:13:03.01,Default,,0000,0000,0000,,Just short-term.\NIt's the shop near campus.
+Dialogue: 0,0:13:03.51,0:13:06.39,Default,,0000,0000,0000,,You know, the one along the road\Nwith the long-haired manager?
+Dialogue: 0,0:13:06.39,0:13:08.55,Default,,0000,0000,0000,,{\i1}Oh, that shop, huh?{\i0}
+Dialogue: 0,0:13:08.76,0:13:11.43,Default,,0000,0000,0000,,{\i1}Let me know when your shift is set.\NI'll come check you out.{\i0}
+Dialogue: 0,0:13:11.43,0:13:12.68,Default,,0000,0000,0000,,Yeah, drop by!
+Dialogue: 0,0:13:13.27,0:13:15.19,Default,,0000,0000,0000,,But why the part-time job?
+Dialogue: 0,0:13:15.19,0:13:17.31,Default,,0000,0000,0000,,Didn't they fix\Nyour broken computer for you?
+Dialogue: 0,0:13:17.56,0:13:20.11,Default,,0000,0000,0000,,{\i1}Yes, they did, but Eita—{\i0}
+Dialogue: 0,0:13:20.11,0:13:23.32,Default,,0000,0000,0000,,{\i1}my guildmate\Nswapped out some parts for free,{\i0}
+Dialogue: 0,0:13:23.32,0:13:25.74,Default,,0000,0000,0000,,{\i1}but I think they'd be pretty expensive\Nif I bought them.{\i0}
+Dialogue: 0,0:13:25.74,0:13:26.95,Default,,0000,0000,0000,,Oh.
+Dialogue: 0,0:13:26.95,0:13:29.95,Default,,0000,0000,0000,,{\i1}I just don't feel right\Nabout not paying for anything...{\i0}
+Dialogue: 0,0:13:30.28,0:13:33.29,Default,,0000,0000,0000,,so I'm going to ask about that\Nwhen I log in later.
+Dialogue: 0,0:13:33.29,0:13:35.33,Default,,0000,0000,0000,,{\i1}You're going to ask about it in-game, huh?{\i0}
+Dialogue: 0,0:13:35.33,0:13:36.33,Default,,0000,0000,0000,,That's right.
+Dialogue: 0,0:13:36.75,0:13:40.84,Default,,0000,0000,0000,,Well, I guess since they helped you out,\Nyou're going to have to thank them.
+Dialogue: 0,0:13:40.84,0:13:41.71,Default,,0000,0000,0000,,Momo!
+Dialogue: 0,0:13:42.17,0:13:43.51,Default,,0000,0000,0000,,Hey, they're calling me.
+Dialogue: 0,0:13:43.51,0:13:45.47,Default,,0000,0000,0000,,{\i1}I'm on a group date now,\Nso I'll be going now.{\i0}
+Dialogue: 0,0:13:45.47,0:13:47.13,Default,,0000,0000,0000,,{\i1}Let's sit down and talk another time.{\i0}
+Dialogue: 0,0:13:47.13,0:13:47.97,Default,,0000,0000,0000,,Okay!
+Dialogue: 0,0:13:48.51,0:13:50.89,Default,,0000,0000,0000,,You've been in the ladies' room\Ntoo long, Momo!
+Dialogue: 0,0:13:50.89,0:13:52.85,Default,,0000,0000,0000,,The guys are waiting for you!
+Dialogue: 0,0:13:52.85,0:13:55.18,Default,,0000,0000,0000,,Sorry! I got a call from a friend.
+Dialogue: 0,0:13:55.18,0:13:56.39,Default,,0000,0000,0000,,A friend?
+Dialogue: 0,0:13:56.39,0:13:59.02,Default,,0000,0000,0000,,Akane. She says she\Njust got a part-time job.
+Dialogue: 0,0:13:59.02,0:14:01.07,Default,,0000,0000,0000,,Oh, right, Ms. Kinoshita.
+Dialogue: 0,0:14:01.07,0:14:04.11,Default,,0000,0000,0000,,Come to think of it, she never comes\Nto our group dates anymore.
+Dialogue: 0,0:14:04.11,0:14:06.36,Default,,0000,0000,0000,,She's busy\Nwith her online games right now,
+Dialogue: 0,0:14:06.36,0:14:07.82,Default,,0000,0000,0000,,so let's just give her some space.
+Dialogue: 0,0:14:08.24,0:14:11.49,Default,,0000,0000,0000,,All right! Today's the day\NI'm going to find my prince!
+Dialogue: 0,0:14:12.49,0:14:14.04,Default,,0000,0000,0000,,DONE WITH GROUP DATE!\NANOTHER DAY WITHOUT FINDING MY PRINCE!
+Dialogue: 0,0:14:14.04,0:14:16.29,Default,,0000,0000,0000,,{\an5}DONE WITH GROUP DATE!\NANOTHER DAY WITHOUT FINDING MY PRINCE!
+Dialogue: 0,0:14:14.04,0:14:16.29,Default,,0000,0000,0000,,{\an3}CRYING
+Dialogue: 0,0:14:15.16,0:14:16.29,Default,,0000,0000,0000,,Oh, no.
+Dialogue: 0,0:14:16.96,0:14:20.42,Default,,0000,0000,0000,,{\i1}Momo's ideal man is taking\Nhis sweet time to appear, huh?{\i0}
+Dialogue: 0,0:14:20.42,0:14:25.30,DefaultLower,,0000,0000,0000,,JUST OUT OF THE BATH
+Dialogue: 0,0:14:20.92,0:14:25.30,Default,,0000,0000,0000,,{\an6}COTTON FACE MASK
+Dialogue: 0,0:14:22.13,0:14:25.30,Default,,0000,0000,0000,,{\an8}{\i1}If you give up now,\Nit's game over!{\i0}
+Dialogue: 0,0:14:28.34,0:14:32.30,Default,,0000,0000,0000,,{\an8}{\i1}But to find your ideal man\Nthe moment you meet,{\i0}
+Dialogue: 0,0:14:32.30,0:14:34.18,Default,,0000,0000,0000,,{\an8}{\i1}does that happen in real life?{\i0}
+Dialogue: 0,0:14:36.23,0:14:36.81,Default,,0000,0000,0000,,SYSTEM: AKANE LOGGED IN.
+Dialogue: 0,0:14:36.98,0:14:37.81,Default,,0000,0000,0000,,Hey!
+Dialogue: 0,0:14:39.06,0:14:41.52,Default,,0000,0000,0000,,Hey! Rurihime!
+Dialogue: 0,0:14:42.36,0:14:43.57,Default,,0000,0000,0000,,Akanecchi!
+Dialogue: 0,0:14:44.57,0:14:45.86,Default,,0000,0000,0000,,Long time no see!
+Dialogue: 0,0:14:45.86,0:14:47.07,Default,,0000,0000,0000,,Hello, hello!
+Dialogue: 0,0:14:47.07,0:14:50.20,Default,,0000,0000,0000,,{\an3\fs18}THE TYPE WHO COMES TO HER SENSES
+Dialogue: 0,0:14:47.82,0:14:49.15,Default,,0000,0000,0000,,{\an8}This is Eita, right?
+Dialogue: 0,0:14:48.95,0:14:50.20,Default,,0000,0000,0000,,{\an1}NATURAL
+Dialogue: 0,0:14:49.15,0:14:50.20,Default,,0000,0000,0000,,{\an8}Ooh!
+Dialogue: 0,0:14:51.24,0:14:52.53,Default,,0000,0000,0000,,What have you been up to?
+Dialogue: 0,0:14:52.53,0:14:55.70,Default,,0000,0000,0000,,I was having a guild meeting\Nwith the sub-master just now!
+Dialogue: 0,0:14:55.95,0:14:57.37,Default,,0000,0000,0000,,What? The sub-master?
+Dialogue: 0,0:14:59.79,0:15:00.83,Default,,0000,0000,0000,,Where is he?
+Dialogue: 0,0:15:00.04,0:15:02.46,Default,,0000,0000,0000,,{\an8}I'VE NEVER MET HIM!
+Dialogue: 0,0:15:00.83,0:15:02.46,Default,,0000,0000,0000,,- Over there, see?\N- Huh?
+Dialogue: 0,0:15:02.84,0:15:04.17,Default,,0000,0000,0000,,There!
+Dialogue: 0,0:15:19.35,0:15:22.27,Default,,0000,0000,0000,,Hey, so tiny! The sub-master's tiny!
+Dialogue: 0,0:15:22.86,0:15:25.32,Default,,0000,0000,0000,,He's a member of the Micronests!
+Dialogue: 0,0:15:25.32,0:15:27.65,Default,,0000,0000,0000,,When they're not in combat,\Nthey're extremely tiny!
+Dialogue: 0,0:15:28.19,0:15:30.86,Default,,0000,0000,0000,,People tend to joke about them,
+Dialogue: 0,0:15:30.86,0:15:33.28,Default,,0000,0000,0000,,but you can train a Micronest\Nto become strong!
+Dialogue: 0,0:15:33.70,0:15:35.53,Default,,0000,0000,0000,,Right, Mr. takezo?
+Dialogue: 0,0:15:34.03,0:15:37.54,Default,,0000,0000,0000,,{\an7}IT BECOMES HUGE\NDURING A BATTLE
+Dialogue: 0,0:15:35.53,0:15:37.54,Default,,0000,0000,0000,,Hello, Akane!
+Dialogue: 0,0:15:38.04,0:15:40.33,Default,,0000,0000,0000,,{\i1}I'm Takezo Kamota.{\i0}
+Dialogue: 0,0:15:40.33,0:15:43.79,Default,,0000,0000,0000,,{\i1}My character name is "takezo"\Nspelled out in English.{\i0}
+Dialogue: 0,0:15:44.25,0:15:45.71,Default,,0000,0000,0000,,Huh? Mr. Kamota?
+Dialogue: 0,0:15:45.71,0:15:48.84,Default,,0000,0000,0000,,Tsk tsk tsk!\NIn here, we call him Mr. takezo!
+Dialogue: 0,0:15:48.84,0:15:50.30,Default,,0000,0000,0000,,Oh, that's right! Sorry!
+Dialogue: 0,0:15:50.76,0:15:53.93,Default,,0000,0000,0000,,Since Mr. takezo usually\Ndoesn't leave the dungeons,
+Dialogue: 0,0:15:53.93,0:15:57.31,Default,,0000,0000,0000,,it's pretty rare to see him\Nin the guild hall, right?
+Dialogue: 0,0:15:57.77,0:16:02.14,Default,,0000,0000,0000,,He's adorable, but if you zoom out\Neven a little, Mr. takezo disappears!
+Dialogue: 0,0:16:02.14,0:16:03.81,Default,,0000,0000,0000,,I know, right?
+Dialogue: 0,0:16:03.94,0:16:05.40,Default,,0000,0000,0000,,Oh, by the way.
+Dialogue: 0,0:16:05.40,0:16:08.19,Default,,0000,0000,0000,,There's something\NI wanted to ask you, Rurihime.
+Dialogue: 0,0:16:08.19,0:16:09.44,Default,,0000,0000,0000,,What is it?
+Dialogue: 0,0:16:10.03,0:16:11.70,Default,,0000,0000,0000,,{\i1}About how much were the repair fees{\i0}
+Dialogue: 0,0:16:11.70,0:16:15.32,Default,,0000,0000,0000,,{\i1}for the computer\Nyou fixed for me the other day?{\i0}
+Dialogue: 0,0:16:15.32,0:16:16.83,Default,,0000,0000,0000,,{\an4}Akane > About how much\Nwere the repair fees\Nfor the computer you fixed\Nfor me the other day?
+Dialogue: 0,0:16:16.83,0:16:19.83,Default,,0000,0000,0000,,{\an4}Akane > About how much\Nwere the repair fees\Nfor the computer you fixed\Nfor me the other day?\NRurihime > That's a secret.
+Dialogue: 0,0:16:17.79,0:16:20.54,Default,,0000,0000,0000,,{\i1}What? Why?{\i0}
+Dialogue: 0,0:16:19.83,0:16:21.50,Default,,0000,0000,0000,,{\an4}Rurihime > That's a secret.\NAkane > What? Why?
+Dialogue: 0,0:16:21.50,0:16:25.71,Default,,0000,0000,0000,,{\an4}Akane > What? Why?\NRurihime > Those parts were\Nall secondhand, so no need\Nto worry about them, okay?
+Dialogue: 0,0:16:26.13,0:16:28.30,Default,,0000,0000,0000,,I can't let you do that.
+Dialogue: 0,0:16:28.34,0:16:29.84,Default,,0000,0000,0000,,What?
+Dialogue: 0,0:16:31.13,0:16:33.22,Default,,0000,0000,0000,,What should we do, Mr. takezo?
+Dialogue: 0,0:16:33.68,0:16:38.22,Default,,0000,0000,0000,,I can see where you're both coming from,\Nso that's a hard one.
+Dialogue: 0,0:16:38.81,0:16:40.18,Default,,0000,0000,0000,,How about we compromise
+Dialogue: 0,0:16:40.18,0:16:45.48,Default,,0000,0000,0000,,by asking her to take part\Nin that plan we were just discussing?
+Dialogue: 0,0:16:45.48,0:16:47.86,Default,,0000,0000,0000,,Oh! Yes, that sounds good to me!
+Dialogue: 0,0:16:49.78,0:16:50.99,Default,,0000,0000,0000,,{\i1}Plan?{\i0}
+Dialogue: 0,0:17:04.12,0:17:06.13,Default,,0000,0000,0000,,Oh, my gosh, it's Yamada-senpai!
+Dialogue: 0,0:17:06.13,0:17:07.00,Default,,0000,0000,0000,,- What?\N- No way!
+Dialogue: 0,0:17:07.21,0:17:08.34,Default,,0000,0000,0000,,Should we talk to him?
+Dialogue: 0,0:17:08.34,0:17:11.13,Default,,0000,0000,0000,,What? What should we say? Um...
+Dialogue: 0,0:17:11.13,0:17:12.67,Default,,0000,0000,0000,,Bring up games, maybe?
+Dialogue: 0,0:17:12.67,0:17:16.30,Default,,0000,0000,0000,,Right, what was it called again? F-P...
+Dialogue: 0,0:17:16.30,0:17:17.47,Default,,0000,0000,0000,,Hey, someone showed up.
+Dialogue: 0,0:17:19.47,0:17:20.31,Default,,0000,0000,0000,,Yo.
+Dialogue: 0,0:17:20.72,0:17:21.64,Default,,0000,0000,0000,,Yo.
+Dialogue: 0,0:17:21.64,0:17:24.02,Default,,0000,0000,0000,,Taking out the trash? Looks heavy.
+Dialogue: 0,0:17:25.02,0:17:27.86,Default,,0000,0000,0000,,As usual, the girls\Ncan't take their eyes off you.
+Dialogue: 0,0:17:28.52,0:17:31.73,Default,,0000,0000,0000,,If you would just enter the pageant,\Nyou'd win big time.
+Dialogue: 0,0:17:31.73,0:17:34.15,Default,,0000,0000,0000,,But you turned them down again this year!\NWhat a waste!
+Dialogue: 0,0:17:35.20,0:17:39.03,Default,,0000,0000,0000,,But the pageant committee\Nstill hasn't given up hope, you know.
+Dialogue: 0,0:17:40.53,0:17:42.33,Default,,0000,0000,0000,,They asked me to talk you into it.
+Dialogue: 0,0:17:43.95,0:17:48.33,Default,,0000,0000,0000,,{\i1}I bet if you ever started dating,\Nthere'd be girls in tears.{\i0}
+Dialogue: 0,0:17:48.83,0:17:50.42,Default,,0000,0000,0000,,{\i1}There'd be a schoolwide riot.{\i0}
+Dialogue: 0,0:17:51.09,0:17:51.92,Default,,0000,0000,0000,,So?
+Dialogue: 0,0:17:52.38,0:17:53.42,Default,,0000,0000,0000,,Nothing.
+Dialogue: 0,0:17:54.01,0:17:56.43,Default,,0000,0000,0000,,You free today?\NWanna play when we get home?
+Dialogue: 0,0:17:56.43,0:17:58.30,Default,,0000,0000,0000,,{\an8}OKAY
+Dialogue: 0,0:17:57.34,0:17:58.84,Default,,0000,0000,0000,,Yamada!
+Dialogue: 0,0:17:58.84,0:17:59.68,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:18:00.01,0:18:02.93,Default,,0000,0000,0000,,Your phone's been ringing nonstop\Nin the classroom!
+Dialogue: 0,0:18:03.47,0:18:04.31,Default,,0000,0000,0000,,Thanks.
+Dialogue: 0,0:18:05.56,0:18:08.10,Default,,0000,0000,0000,,Seriously, what was that?
+Dialogue: 0,0:18:08.10,0:18:10.11,Default,,0000,0000,0000,,Can't you be a little friendlier?
+Dialogue: 0,0:18:10.61,0:18:13.32,Default,,0000,0000,0000,,You know, like this. "Thank you!"
+Dialogue: 0,0:18:13.32,0:18:14.94,Default,,0000,0000,0000,,Like that?
+Dialogue: 0,0:18:13.32,0:18:16.20,Default,,0000,0000,0000,,{\an8}{\i1}Nonstop means it's\Nfrom Eita, I guess?{\i0}
+Dialogue: 0,0:18:14.94,0:18:19.11,Default,,0000,0000,0000,,"Thank you so much, my kittens!"
+Dialogue: 0,0:18:19.11,0:18:19.95,Default,,0000,0000,0000,,Or maybe...
+Dialogue: 0,0:18:28.54,0:18:31.25,Default,,0000,0000,0000,,It was vibrating on your desk,\Nmaking too much noise...
+Dialogue: 0,0:18:31.92,0:18:35.67,Default,,0000,0000,0000,,{\an4}WORLD HISTORY
+Dialogue: 0,0:18:32.50,0:18:34.51,Default,,0000,0000,0000,,so I put a towel under it.
+Dialogue: 0,0:18:36.84,0:18:38.13,Default,,0000,0000,0000,,Sorry about that.
+Dialogue: 0,0:18:40.26,0:18:42.51,Default,,0000,0000,0000,,Thank you very much, Tsubaki.
+Dialogue: 0,0:18:49.90,0:18:52.40,Default,,0000,0000,0000,,I watched the livestream\Nof your match yesterday.
+Dialogue: 0,0:18:53.23,0:18:55.61,Default,,0000,0000,0000,,Your aim was too sloppy.\NYour reactions were too slow.
+Dialogue: 0,0:18:55.61,0:18:56.53,Default,,0000,0000,0000,,You've gotten rusty.
+Dialogue: 0,0:18:57.36,0:18:59.82,Default,,0000,0000,0000,,Since you're slacking off\Nby playing that MMO,
+Dialogue: 0,0:18:59.82,0:19:02.03,Default,,0000,0000,0000,,you're not a good FPS player anymore,\Nare you?
+Dialogue: 0,0:19:03.28,0:19:06.37,Default,,0000,0000,0000,,It was an overseas server last night,
+Dialogue: 0,0:19:06.37,0:19:07.33,Default,,0000,0000,0000,,so the lag was crazy—
+Dialogue: 0,0:19:07.33,0:19:08.91,Default,,0000,0000,0000,,Don't blame the connection.
+Dialogue: 0,0:19:10.50,0:19:11.33,Default,,0000,0000,0000,,Right.
+Dialogue: 0,0:19:17.05,0:19:29.27,Default,,0000,0000,0000,,GUILD NOTICE\NThis year, our guild, Chocolate Rabbit,\Nwill once again be taking part in the upcoming\NTousei Academy Culture Festival. We would like you\Nto obtain tickets for each participating member,\Nwho are as follows...\N
+Dialogue: 0,0:19:29.27,0:19:32.56,Default,,0000,0000,0000,,{\an8}Eita Sasaki\NRuna Sasaki\NTakezo Kamota\N& Akane Kinoshita (our sponsor)
+Dialogue: 0,0:19:31.10,0:19:32.06,Default,,0000,0000,0000,,{\i1}Sponsor?{\i0}
+Dialogue: 0,0:19:34.11,0:19:35.94,Default,,0000,0000,0000,,What are you playing? FOS?
+Dialogue: 0,0:19:36.86,0:19:37.69,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:19:38.61,0:19:39.57,Default,,0000,0000,0000,,Is it fun?
+Dialogue: 0,0:19:40.57,0:19:41.41,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:19:43.66,0:19:44.95,Default,,0000,0000,0000,,Hmm.
+Dialogue: 0,0:21:19.80,0:21:21.38,Default,,0000,0000,0000,,Wh-What's this?
+Dialogue: 0,0:21:21.38,0:21:22.97,Default,,0000,0000,0000,,It's an external GPU.
+Dialogue: 0,0:21:22.80,0:21:25.38,Default,,0000,0000,0000,,{\an8}GPU? IT'S BIGGER THAN MY PC...
+Dialogue: 0,0:21:23.38,0:21:25.38,Default,,0000,0000,0000,,Don't disconnect it\Nwhen you're playing games.
+Dialogue: 0,0:21:26.26,0:21:28.05,Default,,0000,0000,0000,,- The whole time?\N- Yes.
+Dialogue: 0,0:21:27.80,0:21:29.76,Default,,0000,0000,0000,,{\an8}THE WHOLE TIME...
+Dialogue: 0,0:21:28.55,0:21:32.73,Default,,0000,0000,0000,,Hey, but it feels like it got faster.
+Dialogue: 0,0:21:33.18,0:21:34.60,Default,,0000,0000,0000,,It feels really snappy.
+Dialogue: 0,0:21:35.10,0:21:36.02,Default,,0000,0000,0000,,Why?
+Dialogue: 0,0:21:36.02,0:21:38.11,Default,,0000,0000,0000,,You fixed that for me, too?
+Dialogue: 0,0:21:38.11,0:21:39.40,Default,,0000,0000,0000,,You're amazing, Yamada!
+Dialogue: 0,0:21:40.15,0:21:42.32,Default,,0000,0000,0000,,All I did was swap out the parts.
+Dialogue: 0,0:21:42.82,0:21:45.99,Default,,0000,0000,0000,,Those parts were mostly leftovers\Nthat Eita had on hand.
+Dialogue: 0,0:21:46.74,0:21:48.78,Default,,0000,0000,0000,,And it's faster now,\Nbecause aside from the GPU,
+Dialogue: 0,0:21:48.78,0:21:52.79,Default,,0000,0000,0000,,I also switched out the previous-gen CPU\Nand doubled your RAM
+Dialogue: 0,0:21:52.79,0:21:55.62,Default,,0000,0000,0000,,and swapped out your hard drive\Nwith an SSD.
+Dialogue: 0,0:21:58.13,0:22:02.96,Default,,0000,0000,0000,,I don't get it, but are you saying\Nit's like a different machine inside?
+Dialogue: 0,0:22:03.46,0:22:04.97,Default,,0000,0000,0000,,Well, you could say that.
+Dialogue: 0,0:22:07.84,0:22:10.64,Default,,0000,0000,0000,,Thanks, Yamada! I owe you one!
+Dialogue: 0,0:22:11.31,0:22:12.14,Default,,0000,0000,0000,,No, no.
+Dialogue: 0,0:22:14.43,0:22:16.44,Default,,0000,0000,0000,,{\an8}YOU ARE TRULY A GOD...
+Dialogue: 0,0:22:16.94,0:22:17.44,Default,,0000,0000,0000,,{\an8}LATER
+Dialogue: 0,0:22:19.19,0:22:23.07,Default,,0000,0000,0000,,Today, at our "Welcome Back, Akanecchi"\Nprivate event,
+Dialogue: 0,0:22:23.07,0:22:27.49,Default,,0000,0000,0000,,the three of us will be\Ngoing on a Dungeon Raid Tour!
+Dialogue: 0,0:22:27.49,0:22:29.41,Default,,0000,0000,0000,,Let's do this!
+Dialogue: 0,0:22:28.53,0:22:29.95,Default,,0000,0000,0000,,{\an6}THIRD MEMBER
+Dialogue: 0,0:22:30.49,0:22:32.54,Default,,0000,0000,0000,,I-I'm looking forward\Nto doing this with you!
+Dialogue: 0,0:22:33.04,0:22:36.33,Default,,0000,0000,0000,,You don't have to get\Nso nervous, all right?
+Dialogue: 0,0:22:36.75,0:22:40.92,Default,,0000,0000,0000,,At your current level, you won't have\Nany trouble clearing today's dungeon,
+Dialogue: 0,0:22:40.92,0:22:42.04,Default,,0000,0000,0000,,so don't worry!
+Dialogue: 0,0:22:42.34,0:22:45.51,Default,,0000,0000,0000,,We'll be throwing\Nour full support behind you!
+Dialogue: 0,0:22:46.72,0:22:50.76,Default,,0000,0000,0000,,{\i1}Mr. Kamota, you're so kind,\Nboth in-game and in real life!{\i0}
+Dialogue: 0,0:22:51.72,0:22:55.56,Default,,0000,0000,0000,,Your avatar is somehow so you.\NI think I like it!
+Dialogue: 0,0:22:58.39,0:23:00.31,Default,,0000,0000,0000,,Okay, you guys, come on!
+Dialogue: 0,0:23:00.86,0:23:02.82,Default,,0000,0000,0000,,To the dungeon! Go!
+Dialogue: 0,0:23:02.82,0:23:03.82,Default,,0000,0000,0000,,- Right!\N- Right!
+Dialogue: 0,0:23:04.48,0:23:08.20,Default,,0000,0000,0000,,{\i1}All right! I'm going to try\Nto be as useful as possible!{\i0}
+Dialogue: 0,0:23:08.32,0:23:09.32,Default,,0000,0000,0000,,{\an8}GPU
+Dialogue: 0,0:23:28.01,0:23:31.43,Default,,0000,0000,0000,,{\i1}Whaaat?!{\i0}
+Dialogue: 0,0:23:38.10,0:23:40.02,Default,,0000,0000,0000,,{\an8}HE'S TRULY A DEMON GOD...
+Dialogue: 0,0:23:38.35,0:23:39.48,Default,,0000,0000,0000,,{\i1}Talk about a huge gap.{\i0}
+
+
+ 
